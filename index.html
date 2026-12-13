@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>হারেস পিকআপ সার্ভিস | বাংলাদেশে পিকআপ ভাড়া</title>
+<meta name="description" content="বাসা বদল বা দোকানের মাল পাঠাতে বগুড়া থেকে পিকআপ ভাড়া নিন। WhatsApp-এ ভাড়া জানুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="logo" aria-hidden="true">🚚</span>হারেস পিকআপ সার্ভিস</a>
+    <nav class="nav" aria-label="মূল মেনু">
+      <a href="#home" class="active">হোম</a>
+      <a href="#pickups">পিকআপ</a>
+      <a href="#uses">সেবা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+    <span class="loc">বগুড়া, ঢাকা</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>আপনার মালামাল<br>গন্তব্যে পৌঁছে দিই</h1>
+        <p>বাসা বদল বা দোকানের মাল পাঠাতে<br>বগুড়া থেকে পিকআপ ভাড়া নিন।</p>
+        <button class="btn btn-gold" data-wa="general"><span class="wa-ico" aria-hidden="true"></span>WhatsApp-এ ভাড়া জানুন</button>
+      </div>
+      <figure class="photo hero-photo" data-img="images/hero.jpg">
+        <img src="images/hero.jpg" alt="নীল রঙের পিকআপ ভ্যান" onerror="this.parentNode.classList.add('noimg')">
+        <figcaption class="tag">নমুনা ছবি</figcaption>
+      </figure>
+    </section>
+
+    <!-- ভাড়া জানুন ফর্ম (হিরোর ঠিক নিচে) -->
+    <section class="quote" id="quote">
+      <div class="quote-box">
+        <h2>ট্রিপের ভাড়া জানুন</h2>
+        <form id="tripForm" novalidate>
+          <label class="field">
+            <span>মাল তোলার জায়গা</span>
+            <input type="text" id="from" placeholder="যেমন উত্তর বাড্ডা" required>
+          </label>
+          <label class="field">
+            <span>মাল নামানোর জায়গা</span>
+            <input type="text" id="to" placeholder="যেমন মিরপুর ১০" required>
+          </label>
+          <label class="field">
+            <span>তারিখ</span>
+            <input type="date" id="date" required>
+          </label>
+          <label class="field">
+            <span>কী মাল যাবে</span>
+            <input type="text" id="goods" placeholder="যেমন আসবাব" required>
+          </label>
+          <button type="submit" class="btn btn-navy">মেসেজ তৈরি করুন</button>
+        </form>
+        <p class="error" id="formError" role="alert" hidden></p>
+        <p class="note">ফর্মের তথ্য দিয়ে WhatsApp-এ মেসেজ তৈরি হবে। পাঠানোর সময় হারেস ভাইয়ের নম্বর যুক্ত থাকবে।</p>
+      </div>
+    </section>
+
+    <section class="pickups" id="pickups">
+      <div class="narrow">
+        <div class="sec-head">
+          <h2>আমাদের পিকআপ</h2>
+          <span>মালের জন্য পিকআপ রেছে নিন</span>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <figure class="photo" data-img="images/pickup1.jpg">
+              <img src="images/pickup1.jpg" alt="সাদা পিকআপ" onerror="this.parentNode.classList.add('noimg')">
+              <figcaption class="tag">নমুনা ছবি</figcaption>
+            </figure>
+            <div class="card-row"><h3>পিকআপ ১</h3><button class="chip" data-wa="pickup" data-name="পিকআপ ১">ভাড়া জানতে চান</button></div>
+            <p class="price"><span class="coin">৳</span>সর্বনিম্ন মূল্য: ১,০০০ টাকা</p>
+          </article>
+          <article class="card">
+            <figure class="photo" data-img="images/pickup2.jpg">
+              <img src="images/pickup2.jpg" alt="নীল পিকআপ" onerror="this.parentNode.classList.add('noimg')">
+              <figcaption class="tag">নমুনা ছবি</figcaption>
+            </figure>
+            <div class="card-row"><h3>পিকআপ ২</h3><button class="chip" data-wa="pickup" data-name="পিকআপ ২">ভাড়া জানতে চান</button></div>
+            <p class="price"><span class="coin">৳</span>সর্বনিম্ন মূল্য: ১,২০০ টাকা</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="uses" id="uses">
+      <div class="wrap">
+        <h2>যে কাজে পিকআপ নেবেন</h2>
+        <div class="use-grid">
+          <article class="use">
+            <figure class="photo" data-img="images/move.jpg"><img src="images/move.jpg" alt="বাসা বদলের মালামাল" onerror="this.parentNode.classList.add('noimg')"></figure>
+            <div><h3>বাসা বদল</h3><p>আসবাব, বাক্স ও ঘরের মাল</p></div>
+          </article>
+          <article class="use">
+            <figure class="photo" data-img="images/shop.jpg"><img src="images/shop.jpg" alt="দোকানের পণ্য" onerror="this.parentNode.classList.add('noimg')"></figure>
+            <div><h3>দোকানের পণ্য</h3><p>কার্টন, বস্তা ও গ্রামের মাল</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="wrap info-grid">
+        <div>
+          <h2>তিন ধাপে ট্রিপ ঠিক করুন</h2>
+          <ol class="steps">
+            <li><b>১</b>রুট আর তারিখ জানান</li>
+            <li><b>২</b>ভাড়া ও গাড়ি জেনে নিন</li>
+            <li><b>৩</b>মাল তোলার সময় ঠিক করুন</li>
+          </ol>
+        </div>
+        <div>
+          <h2>সাধারণ প্রশ্ন</h2>
+          <dl class="faq">
+            <div><dt>ভাড়া কত?</dt><dd>রুট ও মাল দেখে জানানো হবে।</dd></div>
+            <div><dt>বাড্ডার বাইরে যাবে?</dt><dd>সম্ভব আনিয়ে জেনে নিন।</dd></div>
+            <div><dt>মাল ওঠাতে লোক লাগবে?</dt><dd>আগে ভবা বলে করুন।</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="cta">
+      <h2>ট্রিপ নিয়ে হারেস ভাইয়ের সঙ্গে কথা বলুন</h2>
+      <button class="btn btn-gold" data-wa="form"><span class="wa-ico" aria-hidden="true"></span>WhatsApp মেসেজ তৈরি করুন</button>
+    </div>
+    <div class="foot-bar"><span>হারেস পিকআপ সার্ভিস</span><span>হোমপেজের ডিজাইন নমুনা</span></div>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
